@@ -71,5 +71,9 @@ public class App {
         ManejoBasicoExcepciones.evitarCierrePrograma();
 
         System.out.println("\n===== FIN DEL PROGRAMA =====");
+
+        System.out.println("\n===== ENTRADA DE DATOS =====");
+EntradaDeDatos.leerVariosTipos();
+EntradaDeDatos.manejarSaltoDeLineaPendiente();
     }
 }
